@@ -8,6 +8,7 @@ Dida365（滴答清单）v3.0.0 MCP Server + CLI 工具，使用私有 API + Coo
 
 - **MCP Server** - 接入 Claude Code / Cursor / Windsurf，用自然语言管理任务
 - **CLI** - 命令行直接操作，可脚本化、可管道、可接入 OpenClaw
+- **[ReMynd MCP](https://github.com/move37-com/remynd-mcp)** - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 借鉴了 [ticktick-py](https://github.com/lazeroffmichael/ticktick-py) 的私有 API 实现。
 
